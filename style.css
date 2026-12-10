@@ -46,3 +46,48 @@ li {
   border-radius: 6px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
+.form {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.form input {
+  flex: 1;
+  min-width: 140px;
+}
+
+.timer {
+  color: #4a7cff;
+  font-weight: bold;
+}
+
+.timer.over {
+  color: #e53935;
+}
+li {
+  gap: 10px;
+}
+
+.info {
+  flex: 1;
+}
+
+.check {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+li.done .text {
+  text-decoration: line-through;
+  color: #999;
+}
+
+li.done {
+  opacity: 0.6;
+}
+
+li.done .timer {
+  color: #2e9e5b;
+}
