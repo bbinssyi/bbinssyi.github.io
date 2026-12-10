@@ -1,150 +1,42 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HTML 대표 태그 30선</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 첫 번째 홈페이지</title>
   <style>
     body {
-      background-color: #f8f9fa;
-      font-family: 'Noto Sans KR', sans-serif;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 24px;
+      line-height: 1.6;
     }
-
-    .tag-card {
-      background-color: #ffffff;
-      border: 1px solid #dee2e6;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    header, main, footer {
+      max-width: 800px;
+      margin: 0 auto;
     }
-
-    .code-block {
-      background-color: #212529;
-      color: #f8f9fa;
-      padding: 10px;
-      border-radius: 5px;
-      font-family: monospace;
-      font-size: 0.9rem;
-      margin-top: 10px;
-      white-space: pre-wrap;
+    nav a {
+      margin-right: 12px;
     }
   </style>
 </head>
 <body>
-  <div class="container py-5">
-    <h1 class="text-center mb-4">📘 HTML 대표 태그 30선 실습 가이드</h1>
-    <p class="text-center fs-5 mb-5">설명 + 예시를 보며 직접 배워보세요!</p>
+  <header>
+    <h1>환영합니다!</h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">소개</a>
+      <a href="contact.html">연락처</a>
+    </nav>
+  </header>
 
-    <!-- Sample 태그들 (5개씩 나누어 구조 반복) -->
-    <div class="tag-card">
-      <h4>&lt;h1&gt; ~ &lt;h6&gt; - 제목 태그</h4>
-      <p>문서의 제목을 표현해요. 숫자가 작을수록 크고 중요해요.</p>
-      <div class="code-block">
-&lt;h1&gt;제목 1&lt;/h1&gt;
-&lt;h3&gt;제목 3&lt;/h3&gt;
-&lt;h6&gt;제목 6&lt;/h6&gt;
-      </div>
-      <div>
-        <h1>제목 1</h1>
-        <h3>제목 3</h3>
-        <h6>제목 6</h6>
-      </div>
-    </div>
+  <main>
+    <h2>메인 페이지</h2>
+    <p>이곳은 웹사이트의 시작점인 <code>index.html</code> 문서입니다 [0.6.6].</p>
+  </main>
 
-    <div class="tag-card">
-      <h4>&lt;p&gt; - 문단</h4>
-      <p>글의 단락을 만들 때 사용해요.</p>
-      <div class="code-block">
-&lt;p&gt;이것은 문단입니다.&lt;/p&gt;
-      </div>
-      <p>이것은 문단입니다.</p>
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;a&gt; - 링크</h4>
-      <p>다른 웹 페이지로 연결되는 하이퍼링크를 만들어요.</p>
-      <div class="code-block">
-&lt;a href="https://www.google.com"&gt;구글로 이동&lt;/a&gt;
-      </div>
-      <a href="https://www.google.com" target="_blank">구글로 이동</a>
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;img&gt; - 이미지</h4>
-      <p>웹페이지에 이미지를 표시해요.</p>
-      <div class="code-block">
-&lt;img src="https://via.placeholder.com/150" alt="예시 이미지"&gt;
-      </div>
-      <img src="https://via.placeholder.com/150" alt="예시 이미지" />
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;ul&gt; &lt;ol&gt; &lt;li&gt; - 목록</h4>
-      <p>순서 없는 목록과 순서 있는 목록을 만들어요.</p>
-      <div class="code-block">
-&lt;ul&gt;
-  &lt;li&gt;사과&lt;/li&gt;
-  &lt;li&gt;바나나&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ol&gt;
-  &lt;li&gt;첫째&lt;/li&gt;
-  &lt;li&gt;둘째&lt;/li&gt;
-&lt;/ol&gt;
-      </div>
-      <ul>
-        <li>사과</li>
-        <li>바나나</li>
-      </ul>
-      <ol>
-        <li>첫째</li>
-        <li>둘째</li>
-      </ol>
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;input&gt; &lt;button&gt; - 입력과 버튼</h4>
-      <p>사용자로부터 입력을 받거나 클릭 동작을 만듭니다.</p>
-      <div class="code-block">
-&lt;input type="text" placeholder="이름 입력"&gt;
-&lt;button&gt;제출&lt;/button&gt;
-      </div>
-      <input type="text" placeholder="이름 입력" class="form-control mb-2" />
-      <button class="btn btn-primary">제출</button>
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;div&gt; &lt;span&gt; - 레이아웃</h4>
-      <p>&lt;div&gt;는 블록 영역, &lt;span&gt;은 인라인 꾸밈용입니다.</p>
-      <div class="code-block">
-&lt;div style="background:lightblue;"&gt;박스 영역&lt;/div&gt;
-문장 중 &lt;span style="color:red;"&gt;강조&lt;/span&gt;
-      </div>
-      <div style="background:lightblue; padding:10px;">박스 영역</div>
-      <p>문장 중 <span style="color:red;">강조</span> 부분</p>
-    </div>
-
-    <div class="tag-card">
-      <h4>&lt;table&gt; - 표</h4>
-      <p>데이터를 표 형식으로 표시합니다.</p>
-      <div class="code-block">
-&lt;table border="1"&gt;
-  &lt;tr&gt;&lt;th&gt;이름&lt;/th&gt;&lt;th&gt;나이&lt;/th&gt;&lt;/tr&gt;
-  &lt;tr&gt;&lt;td&gt;홍길동&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-      </div>
-      <table class="table table-bordered">
-        <tr><th>이름</th><th>나이</th></tr>
-        <tr><td>홍길동</td><td>30</td></tr>
-      </table>
-    </div>
-
-    <div class="tag-card bg-light text-center">
-      <h5>🎉 이외에도 20가지 태그가 더 있어요!</h5>
-      <p>원하시면 전체 30개 태그를 모두 담은 확장 버전도 만들어드릴게요 😊</p>
-    </div>
-  </div>
+  <footer>
+    <p>&copy; 2026 내 사이트</p>
+  </footer>
 </body>
 </html>
-출처: https://goodsgoods.tistory.com/708 [My Coding World:티스토리]
