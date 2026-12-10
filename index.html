@@ -2,13 +2,17 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>시간관리</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h1>오늘의 할 일</h1>
-  <input id="task" placeholder="할 일 입력">
-  <button onclick="add()">추가</button>
+  <div class="form">
+    <input id="task" placeholder="할 일 입력">
+    <input id="due" type="datetime-local">
+    <button onclick="add()">추가</button>
+  </div>
   <ul id="list"></ul>
   <script src="app.js"></script>
 </body>
