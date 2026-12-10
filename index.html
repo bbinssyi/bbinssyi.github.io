@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>나의 첫 웹페이지</title>
+</head>
+<body>
+  <header>
+    <h1>환영합니다</h1>
+    <nav>
+      <a href="#intro">소개</a>
+      <a href="#list">할 일</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>소개</h2>
+      <p>HTML은 웹페이지의 <strong>뼈대</strong>를 만드는 마크업 언어입니다.</p>
+      <img src="sample.jpg" alt="샘플 이미지" width="200">
+    </section>
+
+    <section id="list">
+      <h2>할 일 목록</h2>
+      <ul>
+        <li>HTML 기본 태그 익히기</li>
+        <li>CSS로 꾸미기</li>
+      </ul>
+
+      <form action="/submit" method="post">
+        <label for="memo">메모 남기기:</label>
+        <input type="text" id="memo" name="memo" placeholder="내용을 입력하세요">
+        <button type="submit">등록</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 내 사이트</p>
+  </footer>
+</body>
+</html>
